@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kupperman Research Group</title>
+<meta name="description" content="Kupperman Research Group, UVA School of Data Science: injury and recovery, implementation science, and AI and wearables.">
+<link rel="alternate" type="text/markdown" href="research.md" title="Markdown version">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ResearchOrganization", "name": "Kupperman Research Group", "alternateName": ["Kupperman Lab"], "url": "https://n-kupperman.github.io/research.html", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Virginia School of Data Science"}, "founder": {"@type": "Person", "name": "Natalie Kupperman", "url": "https://n-kupperman.github.io", "sameAs": ["https://orcid.org/0000-0002-4156-0114", "https://scholar.google.com/citations?user=D5kM8gUAAAAJ"]}, "subOrganization": {"@type": "Organization", "name": "HOOS Lab", "url": "https://hoos-lab.github.io/"}, "knowsAbout": ["injury and return to activity", "implementation science", "sports medicine", "orthopaedics", "AI and wearables", "ACL reconstruction outcomes"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Bagel+Fat+One&family=Space+Grotesk:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F6F3EC;color:#1A2340;font-family:'Space Grotesk',sans-serif}
+a{color:#232D4B}a:hover{color:#C25E00}
+.page{position:relative;overflow:hidden;min-height:100vh}
+.grain{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:multiply;opacity:.15}
+.wrap{max-width:1312px;margin:0 auto;padding:0 32px;position:relative}
+.bar{border-bottom:1px solid rgba(35,45,75,.25);position:relative;font-family:'Schibsted Grotesk',sans-serif}
+.bar nav{max-width:1376px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px}
+.bar .name{font-size:18px;font-weight:700;letter-spacing:-.01em;text-decoration:none;color:#15181E}
+.bar .links{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;font-weight:500}
+.bar .links a{text-decoration:none;color:#15181E;padding:6px 0;border-bottom:2px solid transparent}
+.bar .links a.on,.bar .links a:hover{border-bottom-color:#15181E}
+.bagel{font-family:'Bagel Fat One',sans-serif;font-weight:400;color:#232D4B}
+.hand{font-family:'Caveat',cursive;font-weight:700;color:#E57200}
+.hl{position:relative;display:inline-block;z-index:0}
+.hl:after{content:"";position:absolute;left:-10px;right:-10px;top:18%;bottom:8%;background:#E57200;transform:rotate(-2deg);z-index:-1}
+.hero{position:relative;margin-top:56px;min-height:560px}
+.hero .dots{position:absolute;right:2%;top:-10px;width:480px;height:480px;max-width:60vw;max-height:60vw;border-radius:50%;background:radial-gradient(circle,#E57200 1.6px,transparent 2px) 0 0/9px 9px;}
+.hero .art{position:absolute;right:2%;top:30px;width:46%;max-width:600px;height:auto}
+.hero .copy{position:relative;max-width:720px;display:flex;flex-direction:column;gap:26px}
+h1{margin:0;font-size:clamp(52px,7.4vw,108px);line-height:.92}
+.hero p{margin:0;font-size:20px;line-height:1.55;max-width:540px}
+.areas{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:48px}
+.area{display:flex;flex-direction:column;gap:14px}
+.badge{position:relative;width:96px;height:96px}
+.badge i{position:absolute;inset:0;border-radius:50%}
+.badge i:nth-child(2){mix-blend-mode:multiply}
+.badge i:first-child{background:#E57200}
+.badge i:nth-child(2){background:#232D4B;opacity:.85}
+.badge b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Bagel Fat One',sans-serif;font-weight:400;font-size:40px;color:#F6F3EC}
+.area h2{margin:0;font-size:26px;font-weight:700}
+.area p{margin:0;font-size:16px;line-height:1.6}
+.dash{border-top:3px dashed #232D4B}
+.projects{margin-top:96px;padding-top:28px}
+.projects h2{margin:4px 0 24px;font-size:clamp(28px,3.6vw,44px);font-weight:700;line-height:1.1}
+.proj{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:8px 40px;padding:20px 0;border-top:1px solid rgba(35,45,75,.3)}
+.proj:last-child{border-bottom:1px solid rgba(35,45,75,.3)}
+.proj h3{margin:0;font-size:20px;font-weight:700}
+.proj p{margin:0;font-size:16px;line-height:1.6}
+.pubs{margin-top:96px;padding-top:28px;display:flex;flex-wrap:wrap;gap:24px 56px;align-items:flex-end}
+.pubs .t{flex:999 1 520px;min-width:0}
+.pubs h2{margin:4px 0 0;font-size:clamp(28px,3.6vw,44px);font-weight:700;line-height:1.1}
+.pubs p{margin:10px 0 0;font-size:16px}
+.join{position:relative;margin-top:96px;padding:56px 0 24px}
+.join .dots{position:absolute;left:-200px;top:-20px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,#E57200 2px,transparent 2.4px) 0 0/11px 11px;}
+.join .copy{position:relative;margin-left:200px;max-width:620px;display:flex;flex-direction:column;gap:18px}
+.join h2{margin:0;font-size:clamp(52px,6vw,84px);line-height:.92}
+.join p{margin:0;font-size:19px;line-height:1.55}
+.pill{align-self:flex-start;font-weight:700;font-size:17px;color:#1A2340;background:#E57200;padding:14px 24px;border-radius:999px;text-decoration:none}
+.pill:hover{color:#1A2340;background:#F08A2A}
+footer{margin-top:64px;padding:18px 0 56px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px}
+@media (max-width:820px){
+.hero{min-height:0}
+.hero .art{position:relative;right:auto;top:auto;width:100%;max-width:420px;display:block;margin:0 0 8px auto}
+.hero .dots{width:300px;height:300px}
+.proj{grid-template-columns:1fr}
+.join{padding-top:110px}.join .dots{left:auto;right:-80px;top:-40px;width:200px;height:200px}.join .copy{margin-left:0}
+}
+@media (max-width:600px){.wrap{padding-left:20px;padding-right:20px}.bar nav{padding:16px 20px}}
+/* mobile tap targets */
+.bar .name{padding:10px 0;display:inline-block}
+.bar .links a{padding:10px 0}
+.pubs a,footer a{display:inline-block;padding:8px 0}
+</style>
+</head>
+<body>
+<div class="page">
+<svg class="grain" aria-hidden="true"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 0.55  0 0 0 0 0.52  0 0 0 0 0.48  0 0 0 0.6 0"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+
+<header class="bar"><nav aria-label="Site">
+<a class="name" href="index.html">Natalie Kupperman, PhD, ATC</a>
+<div class="links">
+<a href="https://hoos-lab.github.io/">HOOS Lab ↗</a>
+<a class="on" href="research.html" aria-current="page">Kupperman Research Group</a>
+<a href="advisory.html">Kupperman Advisory</a>
+<a href="publications.html">Publications</a>
+</div>
+</nav></header>
+
+<main class="wrap">
+<section class="hero">
+<div class="dots" aria-hidden="true"></div>
+<!-- Riso two-ink illustration: data points and a trend line, orange layer printed slightly off-register under navy -->
+<svg class="art" role="img" aria-label="Riso-style print of scattered data points with a curve that dips and climbs back" viewBox="0 0 600 520">
+<defs><pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.4" fill="#E57200"/></pattern></defs>
+<g transform="translate(10 8)" fill="#E57200">
+<path fill="url(#ht)" d="M40,170 C110,160 150,180 190,260 C220,320 250,380 300,380 C360,380 390,300 430,230 C470,165 520,140 570,140 L570,470 L40,470 Z"/>
+<circle cx="120" cy="96" r="22"/><circle cx="470" cy="80" r="14"/><circle cx="520" cy="300" r="30"/>
+</g>
+<g fill="none" stroke="#232D4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40,170 C110,160 150,180 190,260 C220,320 250,380 300,380 C360,380 390,300 430,230 C470,165 520,140 570,140"/>
+<path transform="translate(10 8)" stroke="#E57200" stroke-width="10" d="M40,170 C110,160 150,180 190,260 C220,320 250,380 300,380 C360,380 390,300 430,230 C470,165 520,140 570,140"/>
+<line x1="40" y1="470" x2="570" y2="470"/><line x1="40" y1="470" x2="40" y2="60"/>
+<g stroke-width="2.2"><line x1="40" y1="170" x2="570" y2="170" stroke-dasharray="3 10"/></g>
+</g>
+<g fill="#232D4B">
+<circle cx="70" cy="180" r="9"/><circle cx="105" cy="158" r="9"/><circle cx="150" cy="196" r="9"/><circle cx="178" cy="236" r="9"/><circle cx="210" cy="300" r="9"/><circle cx="236" cy="342" r="9"/><circle cx="268" cy="388" r="9"/><circle cx="300" cy="366" r="9"/><circle cx="332" cy="392" r="9"/><circle cx="364" cy="352" r="9"/><circle cx="392" cy="300" r="9"/><circle cx="420" cy="250" r="9"/><circle cx="452" cy="206" r="9"/><circle cx="484" cy="178" r="9"/><circle cx="516" cy="150" r="9"/><circle cx="548" cy="146" r="9"/>
+</g>
+<g fill="none" stroke="#232D4B" stroke-width="3"><circle cx="120" cy="96" r="22"/><circle cx="470" cy="80" r="14"/><circle cx="520" cy="300" r="30"/></g>
+</svg>
+<div class="copy">
+<span class="bagel" style="font-size:30px">kupperman research group</span>
+<h1 class="bagel">getting good evidence <span class="hl">into</span> practice</h1>
+<p>We study how people get hurt, recover and return to activity, how proven care does (or doesn't) reach the people it's meant for, and how data, wearables and AI can help without becoming black boxes.</p>
+<span class="hand" style="font-size:30px;transform:rotate(-3deg);display:inline-block;align-self:flex-start">three ways in ↓</span>
+</div>
+</section>
+
+<section class="areas" aria-label="Research areas">
+<div class="area">
+<div class="badge"><i></i><i style="transform:translate(8px,6px)"></i><b>1</b></div>
+<h2>Injury, recovery &amp; return</h2>
+<p>What predicts injury, what recovery really looks like over time, and how clinicians and staff decide when someone is ready to go back.</p>
+</div>
+<div class="area">
+<div class="badge"><i></i><i style="transform:translate(-7px,8px)"></i><b>2</b></div>
+<h2>Implementation, in real settings</h2>
+<p>Why proven care and good tools often don't get used in clinics and athletic programs, and which strategies actually change that.</p>
+</div>
+<div class="area">
+<div class="badge"><i></i><i style="transform:translate(6px,-7px)"></i><b>3</b></div>
+<h2>AI &amp; wearables that show their work</h2>
+<p>Explainable models, wearable data and AI tools, built and tested with the clinicians, coaches and patients who will rely on them.</p>
+</div>
+</section>
+
+<section class="projects dash" aria-label="Current projects">
+<span class="hand" style="font-size:28px">on the bench right now</span>
+<h2>Current projects</h2>
+<div class="proj"><h3>ARROW &amp; DART</h3><p>As Technical Director of the ACL Reconstruction and Rehabilitation Outcomes Workgroup (ARROW), a 9-site clinical registry, I build its data infrastructure, <a href="https://acldashboard.com">DART</a> (a clinician-facing dashboard), and researcher tools for using the data as a comparison cohort.</p></div>
+<div class="proj"><h3>AI in sports medicine</h3><p>A review of where AI is helping in sports medicine, where it falls short, and the principles for using it responsibly.</p></div>
+<div class="proj"><h3>Can we trust LLM advice?</h3><p>How large language models handle contested sports-science evidence, and what that means for the practitioners who ask them.</p></div>
+</section>
+
+<section class="pubs dash" aria-label="Publications">
+<div class="t"><span class="hand" style="font-size:28px">fresh off the press</span><h2><a href="papers/2026-hando-ai-not-useful-mse.html" style="text-decoration:none">Artificial intelligence is not a useful tool in exercise science and sports medicine</a></h2><p>Hando BR, Kupperman N, Brown DE, Angadi SS · <i>Medicine &amp; Science in Sports &amp; Exercise</i> · 2026</p></div>
+<a href="publications.html" style="font-weight:700;font-size:17px">all publications →</a>
+</section>
+
+<section class="join" aria-label="Join">
+<div class="dots" aria-hidden="true"></div>
+<div class="copy">
+<h2 class="bagel">want in?</h2>
+<p>We work with PhD students, postdocs, MSDS students and clinical and practitioner collaborators who care about getting evidence into practice.</p>
+<a class="pill" href="mailto:kupperman@virginia.edu">how to join</a>
+</div>
+</section>
+
+<footer class="dash"><span>Kupperman Research Group · School of Data Science, University of Virginia · part of UVA's <a href="https://uva-champ.github.io/">Center for Human Motion and Performance (CHAMP)</a></span><span><a href="mailto:kupperman@virginia.edu">kupperman@virginia.edu</a></span></footer>
+</main>
+</div>
+</body>
+</html>

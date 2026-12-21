@@ -1,0 +1,35 @@
+# Natalie Kupperman, PhD, ATC
+
+> Assistant Professor of Data Science at the University of Virginia. Research on athlete injury and return to sport, athlete monitoring and wearables, ACL reconstruction outcomes (ARROW registry), implementation science, and the validation of AI in sports medicine.
+
+Every page on this site has a Markdown copy at the same address ending in .md. Please cite papers by their DOI.
+
+## Pages
+
+- [Home](https://n-kupperman.github.io/index.md): overview of HOOS Lab, Kupperman Research Group and Kupperman Advisory
+- [Kupperman Research Group](https://n-kupperman.github.io/research.md): research areas, current projects, joining the group
+- [Kupperman Advisory](https://n-kupperman.github.io/advisory.md): independent consulting services
+- [Publications](https://n-kupperman.github.io/publications.md): all papers with links to summary pages
+- [CV](https://n-kupperman.github.io/files/Kupperman_CV.pdf): full curriculum vitae (PDF)
+
+## Papers
+
+- [Artificial intelligence is not a useful tool in exercise science and sports medicine](https://n-kupperman.github.io/papers/2026-hando-ai-not-useful-mse.md): Medicine & Science in Sports & Exercise, 2026. DOI 10.1249/MSS.0000000000004045
+- [Artificial intelligence is not a useful tool in exercise science and sports medicine: response to Nindl and Friedl](https://n-kupperman.github.io/papers/2026-hando-ai-response-nindl-friedl-mse.md): Medicine & Science in Sports & Exercise, 2026. DOI 10.1249/MSS.0000000000004046
+- [Psychological and physical readiness profiles for return to sport in patients after anterior cruciate ligament reconstruction: an analysis of 822 patients](https://n-kupperman.github.io/papers/2026-marmura-readiness-profiles-acl-ojsm.md): Orthopaedic Journal of Sports Medicine, 2026. DOI 10.1177/23259671261436441
+- [Entropy as a marker of physiological transition during pediatric cardiopulmonary exercise testing](https://n-kupperman.github.io/papers/2025-ohara-entropy-pediatric-cpet-fphys.md): Frontiers in Physiology, 2025. DOI 10.3389/fphys.2025.1698399
+- [The relationship between psychological readiness to return to sport and kinesiophobia in teens and young adults after anterior cruciate ligament reconstruction](https://n-kupperman.github.io/papers/2025-butler-kinesiophobia-readiness-fpsyg.md): Frontiers in Psychology, 2025. DOI 10.3389/fpsyg.2025.1623398
+- [Call to integrate long tail and dark data for the advancement of sports medicine research](https://n-kupperman.github.io/papers/2025-kupperman-long-tail-dark-data-bjsm.md): British Journal of Sports Medicine, 2025. DOI 10.1136/bjsports-2024-108890
+- [Age and sex differences in Anterior Cruciate Ligament–Return to Sport after Injury subscale scores of emotion, risk appraisal, and confidence after ACL reconstruction](https://n-kupperman.github.io/papers/2025-roman-acl-rsi-age-sex-ojsm.md): Orthopaedic Journal of Sports Medicine, 2025. DOI 10.1177/23259671251356273
+- [Isokinetic knee strength and patient-reported outcomes differ between graft types in adolescents after anterior cruciate ligament reconstruction: a multicenter study](https://n-kupperman.github.io/papers/2025-weaver-graft-type-strength-adolescents-ojsm.md): Orthopaedic Journal of Sports Medicine, 2025. DOI 10.1177/23259671251334143
+- [Femtech in the post-Roe era: implications for female athletes' health monitoring](https://n-kupperman.github.io/papers/2025-kupperman-femtech-post-roe-preprint.md): SocArXiv, 2025. DOI 10.31235/osf.io/6sznc
+- [Neuromuscular performance and the intensity of external training load during the preseason in National Collegiate Athletic Association Division I men's collegiate basketball players](https://n-kupperman.github.io/papers/2025-curtis-neuromuscular-load-basketball-jscr.md): Journal of Strength and Conditioning Research, 2025. DOI 10.1519/JSC.0000000000004947
+- [On leveraging machine learning in sport science in the hypothetico-deductive framework](https://n-kupperman.github.io/papers/2024-rodu-machine-learning-hypothetico-deductive-smo.md): Sports Medicine – Open, 2024. DOI 10.1186/s40798-024-00788-4
+- [Greater changes in self-reported activity level are associated with decreased quality of life in patients following an anterior cruciate ligament reconstruction](https://n-kupperman.github.io/papers/2024-cherelstein-activity-level-quality-of-life-acl-pts.md): Physical Therapy in Sport, 2024. DOI 10.1016/j.ptsp.2024.04.002
+- [Examining lower quadrant overuse injury using wearable sensors: a case series in indoor team-based court sports](https://n-kupperman.github.io/papers/2023-kupperman-overuse-injury-wearable-sensors-josptcases.md): JOSPT Cases, 2023. DOI 10.2519/josptcases.2023.11636
+- [Quantification of workload and wellness measures in a women's collegiate volleyball season](https://n-kupperman.github.io/papers/2021-kupperman-workload-wellness-volleyball-fspor.md): Frontiers in Sports and Active Living, 2021. DOI 10.3389/fspor.2021.702419
+- [Athlete workloads during collegiate women's soccer practice: implications for return to play](https://n-kupperman.github.io/papers/2021-kupperman-practice-workloads-womens-soccer-jat.md): Journal of Athletic Training, 2021. DOI 10.4085/205-20
+- [Global positioning system–derived workload metrics and injury risk in team-based field sports: a systematic review](https://n-kupperman.github.io/papers/2020-kupperman-gps-workload-injury-risk-review-jat.md): Journal of Athletic Training, 2020. DOI 10.4085/1062-6050-473-19
+- [The effects of sex differences and hormonal contraception on outcomes after collegiate sports-related concussion](https://n-kupperman.github.io/papers/2018-gallagher-concussion-sex-hormonal-contraception-jnt.md): Journal of Neurotrauma, 2018. DOI 10.1089/neu.2017.5453
+- [Hair loss in a female distance runner](https://n-kupperman.github.io/papers/2014-kramer-hair-loss-female-distance-runner-ijatt.md): International Journal of Athletic Therapy and Training, 2014. DOI 10.1123/ijatt.2013-0067
+- [Muscle dysmorphia: risk may be influenced by goals of the weightlifter](https://n-kupperman.github.io/papers/2013-skemp-muscle-dysmorphia-weightlifters-jscr.md): Journal of Strength and Conditioning Research, 2013. DOI 10.1519/JSC.0b013e3182825474

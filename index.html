@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natalie Kupperman</title>
+<meta name="description" content="Natalie Kupperman, Assistant Professor of Data Science at the University of Virginia. Athlete injury, implementation science, and AI and wearables.">
+<link rel="alternate" type="text/markdown" href="index.md" title="Markdown version">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Oswald:wght@500;600;700&family=Libre+Franklin:wght@400;500&family=Bagel+Fat+One&family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#15181E;font-family:'Schibsted Grotesk',sans-serif}
+a{color:#15181E}a:not(.band):hover{color:#4A5160}
+.mono{font-family:'JetBrains Mono',monospace}
+.wrap{max-width:1376px;margin:0 auto;padding:0 32px}
+.bar{border-bottom:1px solid #DADDE3}
+.bar nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding-top:18px;padding-bottom:18px}
+.bar .name{font-size:18px;font-weight:700;letter-spacing:-.01em;text-decoration:none}
+.bar .links{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;font-weight:500}
+.bar .links a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.bar .links a:hover{border-bottom-color:#15181E}
+.hero{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:flex-end;padding-top:88px;padding-bottom:72px}
+.hero .main{flex:999 1 640px;min-width:0;display:flex;flex-direction:column;gap:28px}
+.kicker{font-size:13px;letter-spacing:.06em;color:#4A5160}
+h1{margin:0;font-size:clamp(30px,3.6vw,50px);font-weight:800;line-height:1.02;letter-spacing:-.035em;max-width:1000px}
+.lede{margin:0;font-size:20px;line-height:1.55;color:#4A5160;max-width:640px}
+.small{margin:0;font-size:15px;line-height:1.5;color:#4A5160}
+.index{flex:1 1 260px;display:flex;flex-direction:column;gap:10px;font-size:16px;border-top:2px solid #15181E;padding-top:16px}
+.index a{display:flex;justify-content:space-between;text-decoration:none;padding:6px 0}
+.index a span+span{color:#4A5160}
+.band{display:block;text-decoration:none}
+.band .wrap{display:flex;flex-wrap:wrap;gap:24px 64px;align-items:center;padding-top:32px;padding-bottom:32px;position:relative}
+.band .num{flex:none;width:40px;font-size:13px}
+.band .txt{flex:999 1 460px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.band .desc{font-size:19px;line-height:1.5;max-width:600px}
+/* HOOS */
+.hoos{color:#1A2835;border-top:2px solid #232D4B;border-bottom:2px solid #232D4B}
+.hoos .num{color:#3E4D72}
+.hoos .title{font-family:'Oswald',sans-serif;font-size:clamp(34px,4.2vw,46px);font-weight:700;letter-spacing:.04em;line-height:1;color:#232D4B}
+.hoos .desc{font-family:'Libre Franklin',sans-serif}
+.hoos .go{font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;letter-spacing:.12em;color:#E57200}
+.hoos svg{flex:0 1 220px;max-width:220px}
+/* Research group */
+.krg{color:#1A2340;background:#F6F3EC;position:relative;overflow:hidden}
+.krg .dots{position:absolute;right:-110px;bottom:-170px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#E57200 2.4px,transparent 2.9px) 0 0/12px 12px}
+.krg .num{color:#232D4B}
+.krg .title{font-family:'Bagel Fat One',sans-serif;font-size:clamp(34px,4.2vw,48px);line-height:1;color:#232D4B}
+.hl{position:relative;display:inline-block;z-index:0}
+.hl:after{content:"";position:absolute;left:-8px;right:-8px;top:22%;bottom:6%;background:#E57200;transform:rotate(-2deg);z-index:-1}
+.krg .desc{font-family:'Space Grotesk',sans-serif}
+.krg .go{font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:700}
+/* Advisory */
+.adv{color:#fff;background:#10392F}
+.adv .num{color:#9FD9C2}
+.adv .title{font-family:'Fraunces',Georgia,serif;font-size:clamp(34px,4.2vw,46px);font-weight:400;letter-spacing:-.01em;line-height:1.05}
+.adv .desc{color:#D7EDE4}
+.adv .go{font-size:16px;font-weight:600;color:#9FD9C2}
+.adv .list{flex:1 1 280px;display:flex;flex-direction:column;font-size:13px;color:#D7EDE4}
+.adv .list span{padding:10px 0;border-top:1px solid rgba(255,255,255,.25)}
+.adv .list span:last-child{border-bottom:1px solid rgba(255,255,255,.25)}
+.band:hover .go{text-decoration:underline}
+.krg .wrap{z-index:1}
+@media (max-width:1100px){.krg .dots{width:300px;height:300px;right:-110px;bottom:-150px}.krg .txt{padding-right:120px}}
+@media (max-width:600px){.krg .txt{padding-right:0}.krg .dots{width:220px;height:220px;right:-120px;bottom:-150px}}
+.also{padding-top:80px;padding-bottom:40px}
+.also h2{margin:0 0 24px;font-size:32px;font-weight:800;letter-spacing:-.02em}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 40px}
+.grid3 div{border-top:2px solid #15181E;padding:18px 0;display:flex;flex-direction:column;gap:8px}
+.grid3 .mono{font-size:12px;color:#4A5160}
+.grid3 p{margin:0;font-size:17px;line-height:1.5}
+footer{border-top:1px solid #DADDE3;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding-top:40px;padding-bottom:56px}
+footer .h{font-size:22px;font-weight:700;display:block;margin-bottom:8px}
+footer .links{display:flex;flex-wrap:wrap;gap:20px;font-size:15px;align-self:flex-end}
+footer .note{flex-basis:100%;margin:8px 0 0;font-size:13px;color:#4A5160}
+@media (max-width:600px){.wrap{padding-left:20px;padding-right:20px}.hero{padding-top:56px}}
+.band .wrap{min-height:var(--bandh,auto);align-content:center}
+.krg,.adv{border-top:2px solid transparent;border-bottom:2px solid transparent}
+@media (max-width:900px){.adv .list{display:none}.hoos .wrap{flex-wrap:nowrap}.hoos .txt{flex:1 1 auto}.hoos svg{flex:0 0 140px}}
+@media (max-width:600px){.hoos svg{display:none}.hoos .wrap{flex-wrap:wrap}.band .wrap{gap:10px 0;padding-top:28px;padding-bottom:28px}}
+/* mobile tap targets */
+.bar .name{padding:10px 0;display:inline-block}
+.bar .links a{padding:10px 0}
+footer .links{gap:4px 20px}footer .links a{display:inline-block;padding:10px 0}
+footer span a{display:inline-block;padding:6px 0}
+</style>
+</head>
+<body>
+<header class="bar"><nav class="wrap" aria-label="Site">
+<a class="name" href="index.html">Natalie Kupperman, PhD, ATC</a>
+<div class="links">
+<a href="https://hoos-lab.github.io/">HOOS Lab ↗</a>
+<a href="research.html">Kupperman Research Group</a>
+<a href="advisory.html">Kupperman Advisory</a>
+<a href="publications.html">Publications</a>
+</div>
+</nav></header>
+
+<main>
+<section class="wrap hero">
+<div class="main">
+<div class="mono kicker">RESEARCH · PRACTICE · ADVISING</div>
+<h1>I study how athletes and patients perform, get hurt, recover and return, and how data and AI can make those decisions better.</h1>
+<p class="lede">I am an Assistant Professor in the School of Data Science at the University of Virginia. My work runs through three places: a sports-science lab, a research group, and an independent advisory practice.</p>
+<p class="small">Member, <a href="https://uva-champ.github.io/">Center for Human Motion and Performance (CHAMP)</a>, a UVA Research Hub.</p>
+</div>
+<div class="index">
+<a href="https://hoos-lab.github.io/"><span>HOOS Lab</span><span class="mono">01 ↗</span></a>
+<a href="research.html"><span>Kupperman Research Group</span><span class="mono">02 →</span></a>
+<a href="advisory.html"><span>Kupperman Advisory</span><span class="mono">03 →</span></a>
+</div>
+</section>
+
+<a class="band hoos" href="https://hoos-lab.github.io/" aria-label="HOOS Lab (opens the HOOS Lab site)">
+<div class="wrap">
+<div class="num mono">01</div>
+<div class="txt">
+<span class="title">HOOS LAB</span>
+<span class="desc">Health, Outcomes &amp; Optimization in Sport. On-field and on-court analytics, athlete performance, and ticketing and development analytics for UVA Athletics and other teams, built for staff, coaches and athletes.</span>
+<span class="go">EXPLORE HOOS LAB ↗</span>
+</div>
+<svg aria-hidden="true" viewBox="0 0 640 420"><g fill="none" stroke="#232D4B" stroke-width="3"><rect x="10" y="10" width="620" height="400"/><line x1="320" y1="10" x2="320" y2="410"/><circle cx="320" cy="210" r="52"/><rect x="10" y="110" width="80" height="200"/><rect x="550" y="110" width="80" height="200"/></g><g fill="#232D4B"><circle cx="150" cy="80" r="18"/><circle cx="150" cy="210" r="18"/><circle cx="150" cy="340" r="18"/><circle cx="440" cy="120" r="18"/><circle cx="470" cy="300" r="18"/></g><circle cx="290" cy="210" r="18" fill="#fff" stroke="#E57200" stroke-width="5"/><path d="M310,190 C350,140 400,130 430,128" stroke="#E57200" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
+</div>
+</a>
+
+<a class="band krg" href="research.html" aria-label="Kupperman Research Group">
+<div class="dots" aria-hidden="true"></div>
+<div class="wrap">
+<div class="num mono">02</div>
+<div class="txt">
+<span class="title">kupperman research <span class="hl">group</span></span>
+<span class="desc">Translational research that brings data science and AI methods into sports science, sports medicine and orthopaedics, from new methods to tools clinicians actually use.</span>
+<span class="go">see the research →</span>
+</div>
+</div>
+</a>
+
+<a class="band adv" href="advisory.html" aria-label="Kupperman Advisory">
+<div class="wrap">
+<div class="num mono">03</div>
+<div class="txt">
+<span class="title">Kupperman Advisory</span>
+<span class="desc">Independent consulting in sports data and analytics, AI and wearables, and research design and evaluation.</span>
+<span class="go">Work with me →</span>
+</div>
+<div class="list mono"><span>A · SPORTS DATA &amp; WEARABLES</span><span>B · AI &amp; ANALYTICS</span><span>C · RESEARCH &amp; EVALUATION</span><span>D · POLICY &amp; GOVERNANCE</span></div>
+</div>
+</a>
+
+<section class="wrap also" aria-label="Also">
+<h2>Also</h2>
+<div class="grid3">
+<div><span class="mono">TEACHING &amp; MENTORING</span><p>Design, communication and programming courses in the School of Data Science, and a new sports data science practicum. Advisor to PhD, master’s and undergraduate researchers, and faculty advisor to the <a href="https://www.linkedin.com/company/sports-analytics-club-at-uva">Sports Analytics Club at UVA</a>.</p></div>
+<div><span class="mono">SERVICE &amp; REVIEWING</span><p>Chair, SDS Faculty Council. Technical Director, ARROW. NIH Early Career Reviewer. Incoming member, UVA Athletics Advisory Council. Former chair, SDS Design Curriculum Work Group.</p></div>
+<div><span class="mono">TALKS &amp; WRITING</span><p>Invited talks at the MIT Sloan Sports Analytics Conference, the Carnegie Mellon Sports Analytics Conference and the Smithsonian’s Lemelson Center. Recent writing in <i>British Journal of Sports Medicine</i> and <i>Medicine &amp; Science in Sports &amp; Exercise</i>.</p></div>
+</div>
+</section>
+</main>
+
+<footer id="contact" class="wrap">
+<div><span class="h">Get in touch</span><span><a href="mailto:kupperman@virginia.edu">kupperman@virginia.edu</a> · <a href="mailto:kupperman.advisory@gmail.com">kupperman.advisory@gmail.com</a></span></div>
+<div class="links"><a href="publications.html">Publications</a><a href="files/Kupperman_CV.pdf">CV (PDF)</a><a href="https://orcid.org/0000-0002-4156-0114">ORCID</a><a href="https://datascience.virginia.edu/people/natalie-kupperman">UVA profile</a><a href="https://scholar.google.com/citations?user=D5kM8gUAAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.linkedin.com/in/natalie-kupperman/">LinkedIn</a><a href="https://github.com/n-kupperman">GitHub</a></div>
+<p class="note">Kupperman Advisory is an independent business and is not affiliated with or endorsed by the University of Virginia.</p>
+</footer>
+<script>
+{const bs=[...document.querySelectorAll('.band .wrap')];
+function eq(){document.documentElement.style.removeProperty('--bandh');const h=Math.max(...bs.map(b=>b.offsetHeight));document.documentElement.style.setProperty('--bandh',h+'px')}
+const ro=new ResizeObserver(()=>requestAnimationFrame(eq));ro.observe(document.body);
+document.fonts&&document.fonts.ready.then(eq);eq();}
+</script>
+</body>
+</html>

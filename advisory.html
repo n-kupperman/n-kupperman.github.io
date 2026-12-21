@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kupperman Advisory</title>
+<meta name="description" content="Kupperman Advisory: independent consulting in sports data and analytics, AI and wearables, and research design and evaluation.">
+<link rel="alternate" type="text/markdown" href="advisory.md" title="Markdown version">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F4F6F3;color:#13221D;font-family:'Schibsted Grotesk',sans-serif}
+a{color:#1E6B52}a:hover{color:#10392F}
+.mono{font-family:'JetBrains Mono',monospace}
+.wrap{max-width:1376px;margin:0 auto;padding:0 32px}
+.top{background:#10392F;color:#fff}
+.bar{border-bottom:1px solid rgba(255,255,255,.25)}
+.bar nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding-top:18px;padding-bottom:18px}
+.bar a{color:#fff;text-decoration:none}
+.bar .name{font-size:18px;font-weight:700;letter-spacing:-.01em}
+.bar .links{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;font-weight:500}
+.bar .links a{padding:6px 0;border-bottom:2px solid transparent}
+.bar .links a.on,.bar .links a:hover{border-bottom-color:#fff}
+.hero{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:flex-end;padding-top:88px;padding-bottom:96px}
+.hero .main{flex:999 1 620px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.kicker{font-size:13px;letter-spacing:.06em;color:#9FD9C2}
+h1{margin:0;font-family:'Fraunces',Georgia,serif;font-size:clamp(38px,5.2vw,72px);font-weight:400;line-height:1.06;letter-spacing:-.015em}
+.hero p{margin:0;font-size:20px;line-height:1.55;color:#D7EDE4;max-width:620px}
+.ctas{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.btn{font-size:17px;font-weight:700;color:#10392F;background:#9FD9C2;padding:14px 26px;border-radius:999px;text-decoration:none}
+.btn:hover{color:#10392F;background:#BDE7D6}
+.ctas .alt{font-size:16px;font-weight:600;color:#fff}
+.facts{flex:1 1 280px;display:flex;flex-direction:column;font-size:13px;color:#D7EDE4}
+.facts span{padding:12px 0;border-top:1px solid rgba(255,255,255,.25)}
+.facts span:last-child{border-bottom:1px solid rgba(255,255,255,.25)}
+section h2{margin:0 0 8px;font-size:36px;font-weight:800;letter-spacing:-.02em}
+.block{margin-top:80px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 40px}
+.svc{border-top:2px solid #10392F;padding:24px 0 8px;display:flex;flex-direction:column;gap:12px}
+.svc .k{font-size:14px;color:#1E6B52}
+.svc h3{margin:0;font-size:26px;font-weight:700;letter-spacing:-.01em;line-height:1.15}
+.svc p{margin:0;font-size:16px;line-height:1.6}
+.svc .work{font-size:15px;line-height:1.7;color:#3B4C45}
+.svc .work b{color:#13221D}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px}
+.steps div{border-top:2px solid #10392F;padding:20px 0;display:flex;flex-direction:column;gap:8px}
+.steps .n{font-size:40px;color:#1E6B52;line-height:1}
+.steps b{font-size:20px}
+.lead{margin:0 0 20px;font-size:18px;max-width:640px}
+.next{margin:20px 0 0;font-size:16px;max-width:640px;color:#3B4C45}
+.steps span{font-size:16px;line-height:1.55}
+.work-list{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:0 32px}
+.work-list span{padding:18px 0;border-top:1px solid #C9D3CE}
+.work-list .mono{font-size:13px;color:#3B4C45}
+.work-list span:not(.mono){font-size:18px}
+.work-list span:nth-last-child(-n+2){border-bottom:1px solid #C9D3CE}
+.contact{margin-top:88px;display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end;justify-content:space-between}
+.contact h2{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(34px,4.4vw,60px);letter-spacing:-.03em;line-height:1.02;margin:0 0 12px}
+.contact p{margin:0;font-size:18px;line-height:1.55}
+.dark{font-size:18px;font-weight:700;color:#fff;background:#10392F;padding:16px 28px;border-radius:999px;text-decoration:none}
+.dark:hover{color:#fff;background:#1E6B52}
+footer{margin-top:72px;border-top:1px solid #C9D3CE;padding:18px 0 56px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:#3B4C45}
+@media (max-width:600px){.wrap{padding-left:20px;padding-right:20px}.hero{padding-top:56px;padding-bottom:64px}.work-list{grid-template-columns:1fr}.work-list span.mono{border-bottom:none!important;padding-bottom:0}}
+/* mobile tap targets */
+.bar .name{padding:10px 0;display:inline-block}
+.bar .links a{padding:10px 0}
+.ctas .alt{display:inline-block;padding:12px 0}
+</style>
+</head>
+<body>
+<div class="top">
+<header class="bar"><nav class="wrap" aria-label="Site">
+<a class="name" href="index.html">Natalie Kupperman, PhD, ATC</a>
+<div class="links">
+<a href="https://hoos-lab.github.io/">HOOS Lab ↗</a>
+<a href="research.html">Kupperman Research Group</a>
+<a class="on" href="advisory.html" aria-current="page">Kupperman Advisory</a>
+<a href="publications.html">Publications</a>
+</div>
+</nav></header>
+<section class="wrap hero">
+<div class="main">
+<div class="mono kicker">KUPPERMAN ADVISORY</div>
+<h1>Independent advice for teams and companies working with athlete and health data.</h1>
+<p>Sports data and analytics, AI and wearables, research and evaluation, and policy and data governance, from someone who builds and tests these methods for a living.</p>
+<div class="ctas"><a class="btn" href="#contact">Book a scoping call</a><a class="alt" href="#services">See services →</a></div>
+</div>
+<div class="facts mono">
+<span>FOR · athletic departments, teams, sports-tech and health-tech companies, research groups</span>
+<span>FORMAT · advisory retainers, scoped projects, workshops</span>
+</div>
+</section>
+</div>
+
+<main class="wrap">
+<section id="services" class="block" aria-label="Services">
+<h2>Services</h2>
+<div class="cols">
+<div class="svc"><span class="k mono">A</span><h3>Sports data &amp; analytics</h3><p>Turn athlete monitoring data into decisions staff trust: what to track, how to model it, and how to show it.</p><div class="work"><b>Typical work: </b>monitoring audits, dashboard design, injury-risk analysis, staff training.</div></div>
+<div class="svc"><span class="k mono">B</span><h3>AI &amp; wearables</h3><p>Independent review of how health and sport AI products are built, validated and explained to users.</p><div class="work"><b>Typical work: </b>model and validation review, study design for product claims, explainability.</div></div>
+<div class="svc"><span class="k mono">C</span><h3>Research &amp; evaluation</h3><p>Design and evaluate studies and programs, including whether a tool is actually adopted and used.</p><div class="work"><b>Typical work: </b>study design, implementation evaluation (RE-AIM, CFIR), analysis plans, grant support.</div></div>
+<div class="svc"><span class="k mono">D</span><h3>Policy &amp; data governance</h3><p>Policies for collecting, using and protecting athlete data, wearables and AI tools, written so staff can follow them and athletes can trust them.</p><div class="work"><b>Typical work: </b>athlete data privacy and consent policies, wearable technology policies, AI use and vendor-review guidelines.</div></div>
+</div>
+</section>
+
+<section class="block" aria-label="Ways to work together">
+<h2>Ways to work together</h2>
+<p class="lead">Bring me on as an ongoing advisor, not just project by project.</p>
+<div class="steps">
+<div><span class="n mono">01</span><b>Advisory retainer</b><span>A standing monthly arrangement: an expert on call for your staff, regular check-ins, and quick reviews of data questions, vendor claims, new technology and policy as they come up. Best for athletic departments and companies that want ongoing judgment, not a single deliverable.</span></div>
+<div><span class="n mono">02</span><b>Scoped projects</b><span>A defined piece of work with a clear question, timeline and deliverables, such as a monitoring audit, a validation review or a policy draft. Projects often lead into a retainer.</span></div>
+<div><span class="n mono">03</span><b>Workshops &amp; training</b><span>Sessions for coaches, sports medicine and performance staff, or product teams on using athlete data, wearables and AI well.</span></div>
+</div>
+<p class="next">Every engagement starts with a 30-minute call about the problem, the data you have and the decisions it should inform. From there I'll suggest the format that fits.</p>
+</section>
+
+
+
+<section id="contact" class="contact" aria-label="Contact">
+<div style="max-width:720px"><h2>Have a question your data should be answering?</h2><p>Send a few lines about the problem and the data you have.</p></div>
+<a class="dark" href="mailto:kupperman.advisory@gmail.com">kupperman.advisory@gmail.com</a>
+</section>
+
+<footer><span>Kupperman Advisory LLC · Charlottesville, VA</span><span>Independent of, and not endorsed by, the University of Virginia.</span></footer>
+</main>
+</body>
+</html>

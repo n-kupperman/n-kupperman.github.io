@@ -115,7 +115,7 @@ footer{max-width:980px;margin:0 auto;padding:18px 32px 56px;border-top:3px dashe
 def nav(prefix, current=""):
     on = lambda k: ' class="on" aria-current="page"' if k == current else ""
     return (f'<header class="bar"><nav aria-label="Site"><a class="name" href="{prefix}index.html">Natalie Kupperman, PhD, ATC</a>'
-            f'<div class="links"><a href="https://hoos-lab.github.io/">HOOS Lab ↗</a><a href="{prefix}research.html"{on("research")}>Kupperman Research Group</a>'
+            f'<div class="links"><a href="https://hoos-lab.github.io/">HOOS Lab ↗︎</a><a href="{prefix}research.html"{on("research")}>Kupperman Research Group</a>'
             f'<a href="{prefix}advisory.html">Kupperman Advisory</a><a href="{prefix}publications.html"{on("pubs")}>Publications</a></div></nav></header>')
 
 
@@ -173,7 +173,7 @@ def paper_html(p):
 <p class="authors">{', '.join(author_html(a) for a in p['authors'])}</p>
 <p class="venue"><i>{e(p['journal'])}</i> · {p['year']}{vol}</p>
 {notes}
-<div class="actions"><a class="pill" href="https://doi.org/{e(p['doi'])}">Read the paper ↗</a><span>DOI: <a href="https://doi.org/{e(p['doi'])}">{e(p['doi'])}</a></span></div>
+<div class="actions"><a class="pill" href="https://doi.org/{e(p['doi'])}">Read the paper ↗︎</a><span>DOI: <a href="https://doi.org/{e(p['doi'])}">{e(p['doi'])}</a></span></div>
 <h2>Summary</h2>
 <p class="summary">{e(p['summary'])}</p>
 <h2>Topics</h2>

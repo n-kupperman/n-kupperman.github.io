@@ -109,14 +109,14 @@ footer{max-width:980px;margin:0 auto;padding:18px 32px 56px;border-top:3px dashe
 .crumb{display:inline-block;padding:10px 0}
 .actions span a,footer a{display:inline-block;padding:8px 0}
 .list .t{display:inline-block;padding:4px 0}
-@media (max-width:600px){main{padding:32px 20px 56px}.bar nav{padding:16px 20px}footer{padding:18px 20px 48px}}"""
+@media (max-width:600px){main{padding:32px 20px 56px}.bar nav{padding:18px 20px}footer{padding:18px 20px 48px}}"""
 
 
 def nav(prefix, current=""):
     on = lambda k: ' class="on" aria-current="page"' if k == current else ""
     return (f'<header class="bar"><nav aria-label="Site"><a class="name" href="{prefix}index.html">Natalie Kupperman, PhD, ATC</a>'
-            f'<div class="links"><a href="https://hoos-lab.github.io/">HOOS Lab ↗︎</a><a href="{prefix}research.html"{on("research")}>Kupperman Research Group</a>'
-            f'<a href="{prefix}advisory.html">Kupperman Advisory</a><a href="{prefix}publications.html"{on("pubs")}>Publications</a></div></nav></header>')
+            f'<div class="links"><a href="https://hoos-lab.github.io/">HOOS Lab ↗︎</a><a href="{prefix}research.html"{on("research")}>Research Group</a>'
+            f'<a href="{prefix}publications.html"{on("pubs")}>Publications</a><a href="{prefix}advisory.html">Consulting</a></div></nav></header>')
 
 
 def foot(prefix, md_href):
@@ -159,6 +159,9 @@ def paper_html(p):
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(url)}">
 <link rel="alternate" type="text/markdown" href="{md}" title="Markdown version">
+<link rel="icon" type="image/png" sizes="32x32" href="../files/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../files/favicon-16.png">
+<link rel="apple-touch-icon" href="../files/favicon-180.png">
 {chr(10).join(meta)}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {HEAD_FONTS}
@@ -228,6 +231,9 @@ def pubs_html():
 <meta name="description" content="Peer-reviewed papers, editorials and preprints by Natalie Kupperman, PhD, ATC, on athlete monitoring, injury and return to sport, ACL reconstruction outcomes, and AI in sports medicine.">
 <link rel="canonical" href="{BASE}/publications.html">
 <link rel="alternate" type="text/markdown" href="publications.md" title="Markdown version">
+<link rel="icon" type="image/png" sizes="32x32" href="files/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="files/favicon-16.png">
+<link rel="apple-touch-icon" href="files/favicon-180.png">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {HEAD_FONTS}
 <style>{CSS}</style>
@@ -265,25 +271,25 @@ PAGES_MD = {
 Assistant Professor (tenure-track), School of Data Science, University of Virginia.
 Contact: kupperman@virginia.edu · ORCID: [0000-0002-4156-0114](https://orcid.org/0000-0002-4156-0114) · [UVA profile](https://datascience.virginia.edu/people/natalie-kupperman) · [Google Scholar](https://scholar.google.com/citations?user=D5kM8gUAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/natalie-kupperman/) · [GitHub](https://github.com/n-kupperman) · [CV (PDF)](files/Kupperman_CV.pdf)
 
-I study how athletes and patients perform, get hurt, recover and return, and how data and AI can make those decisions better. My work runs through three places: a sports-science lab, a research group, and an independent advisory practice. Member, [Center for Human Motion and Performance (CHAMP)](https://uva-champ.github.io/), a UVA Research Hub.
+I explore how people perform, get hurt, recover and return, and how data and AI can make those decisions better. My work happens in two places: a sports analytics and sports science lab, and a sports science and biomedical research group.
 
 ## 01 · HOOS Lab
 Health, Outcomes & Optimization in Sport. On-field and on-court analytics, athlete performance, and ticketing and development analytics for UVA Athletics and other teams, built for staff, coaches and athletes. Site: https://hoos-lab.github.io/
 
 ## 02 · Kupperman Research Group
-Translational research that brings data science and AI methods into sports science, sports medicine and orthopaedics, from new methods to tools clinicians actually use. Page: [research.md](research.md)
-
-## 03 · Kupperman Advisory
-Independent consulting in sports data and wearables, AI and analytics, research and evaluation, and policy and governance. Contact: kupperman.advisory@gmail.com. Page: [advisory.md](advisory.md)
+Translational research that brings data science and AI methods into sports science, sports medicine, orthopaedics and biomedical research, from new methods to tools clinicians actually use. Part of UVA's Center for Human Motion and Performance (CHAMP). Page: [research.md](research.md)
 
 ## Also
 - **Teaching & mentoring:** Design, communication and programming courses in the School of Data Science, and a new sports data science practicum. Advisor to PhD, master's and undergraduate researchers, and faculty advisor to the Sports Analytics Club at UVA.
 - **Service & reviewing:** Chair, SDS Faculty Council. Technical Director, ARROW. NIH Early Career Reviewer. Incoming member, UVA Athletics Advisory Council. Former chair, SDS Design Curriculum Work Group.
 - **Talks & writing:** Invited talks at the MIT Sloan Sports Analytics Conference, the Carnegie Mellon Sports Analytics Conference and the Smithsonian's Lemelson Center. Recent writing in British Journal of Sports Medicine and Medicine & Science in Sports & Exercise.
 
+## Consulting: Kupperman Advisory
+Independent consulting in sports data and wearables, AI and analytics, research and evaluation, and policy and governance. Contact: kupperman.advisory@gmail.com. Page: [advisory.md](advisory.md)
+
 Publications: [publications.md](publications.md)
 
-Kupperman Advisory is an independent business and is not affiliated with or endorsed by the University of Virginia.
+This is a personal website. Kupperman Advisory is an independent business and is not affiliated with or endorsed by the University of Virginia.
 """,
 "research.md": """# Kupperman Research Group: getting good evidence into practice
 
@@ -313,7 +319,7 @@ We work with PhD students, postdocs, MSDS students and clinical and practitioner
 """,
 "advisory.md": """# Kupperman Advisory
 
-Independent advice for teams and companies working with athlete and health data. Sports data and analytics, AI and wearables, research and evaluation, and policy and data governance, from someone who builds and tests these methods for a living.
+Independent advice for teams and companies working with athlete and biometric data. Sports data and analytics, AI and wearables, research and evaluation, and policy and data governance, from someone who builds and tests these methods for a living.
 
 - **For:** athletic departments, teams, sports-tech and health-tech companies, research groups
 - **Format:** advisory retainers, scoped projects, workshops
@@ -322,11 +328,10 @@ Independent advice for teams and companies working with athlete and health data.
 ## Services
 - **A · Sports data & analytics.** Turn athlete monitoring data into decisions staff trust: what to track, how to model it, and how to show it. Typical work: monitoring audits, dashboard design, injury-risk analysis, staff training.
 - **B · AI & wearables.** Independent review of how health and sport AI products are built, validated and explained to users. Typical work: model and validation review, study design for product claims, explainability.
-- **C · Research & evaluation.** Design and evaluate studies and programs, including whether a tool is actually adopted and used. Typical work: study design, implementation evaluation (RE-AIM, CFIR), analysis plans, grant support.
-- **D · Policy & data governance.** Policies for collecting, using and protecting athlete data, wearables and AI tools, written so staff can follow them and athletes can trust them. Typical work: athlete data privacy and consent policies, wearable technology policies, AI use and vendor-review guidelines.
+- **C · Policy & data governance.** Policies for collecting, using and protecting athlete data, wearables and AI tools, written so staff can follow them and athletes can trust them. Typical work: athlete data privacy and consent policies, wearable technology policies, AI use and vendor-review guidelines.
+- **D · Research & evaluation.** Design and evaluate studies and programs, including whether a tool is actually adopted and used. Typical work: study design, implementation evaluation (RE-AIM, CFIR), analysis plans, grant support.
 
 ## Ways to work together
-Bring Kupperman Advisory on as an ongoing advisor, not just project by project.
 1. **Advisory retainer.** A standing monthly arrangement: an expert on call for your staff, regular check-ins, and quick reviews of data questions, vendor claims, new technology and policy as they come up. Best for athletic departments and companies that want ongoing judgment, not a single deliverable.
 2. **Scoped projects.** A defined piece of work with a clear question, timeline and deliverables, such as a monitoring audit, a validation review or a policy draft. Projects often lead into a retainer.
 3. **Workshops & training.** Sessions for coaches, sports medicine and performance staff, or product teams on using athlete data, wearables and AI well.
